@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Character Selector</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        select{
+            padding: 8px;
+            font-size: 16px;
+        }
+
+        img{
+            margin-top: 20px;
+            width: 250px;
+        }
+    </style>
+
+    <script>
+        function changeImage(){
+
+            var character = document.getElementById("characters").value;
+            var img = document.getElementById("characterImage");
+
+            if(character == "Garfield"){
+                img.src = "garfield.jpg"; 
+                
+            }
+            else if(character == "jon"){
+                img.src = "jon.jpg"; 
+                
+            }
+            else if(character == "odie"){
+                img.src = "odie.jpg"; 
+                
+            }
+            else if(character == "pooky"){
+                img.src = "pooky.jpg"; 
+                
+            }
+
+        }
+    </script>
+
+</head>
+
+<body>
+
+    <h2>Select a Character</h2>
+
+    <select id="characters" onchange="changeImage()">
+        <option value="">--Select Character--</option>
+        <option value="Garfield">Garfield</option>
+        <option value="jon">jon</option>
+        <option value="odie">odie</option>
+        <option value="pooky">pooky</option>
+    </select>
+
+    <br><br>
+
+
+    <img id="characterImage" src="" alt="Character Image">
+
+</body>
+</html>
